@@ -1,0 +1,26 @@
+# Copy to configs/models.toml and edit. Check each provider's docs for current model names.
+# provider = "openai" works for any OpenAI compatible API: OpenAI, Ollama, vLLM, Groq, OpenRouter, Together.
+
+[[models]]
+name = "llama-3.1-8b"              # free, runs locally: `ollama pull llama3.1:8b`
+provider = "openai"
+base_url = "http://localhost:11434/v1"
+model = "llama3.1:8b"
+
+[[models]]
+name = "qwen-2.5-7b"               # free, runs locally: `ollama pull qwen2.5:7b`
+provider = "openai"
+base_url = "http://localhost:11434/v1"
+model = "qwen2.5:7b"
+
+[[models]]
+name = "gpt-mini"
+provider = "openai"
+model = "gpt-4o-mini"              # replace with a current small OpenAI model
+api_key_env = "OPENAI_API_KEY"
+
+[[models]]
+name = "claude-haiku"
+provider = "anthropic"
+model = "claude-haiku-4-5"         # replace with a current Haiku model name
+api_key_env = "ANTHROPIC_API_KEY"

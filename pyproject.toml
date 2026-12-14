@@ -1,0 +1,18 @@
+[project]
+name = "haggle-arena"
+version = "0.1.0"
+description = "Which AI is the best negotiator, and which pressure tactics make AI shopping agents overpay?"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+haggle = "haggle_arena.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["haggle_arena"]
